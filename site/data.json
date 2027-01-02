@@ -2780,6 +2780,15 @@
       "type": "Walk",
       "url": "https://www.strava.com/activities/21488868210",
       "year": 2026
+    },
+    {
+      "date": "2027-01-02",
+      "hour": 13,
+      "name": "Afternoon Walk",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21561614550",
+      "year": 2027
     }
   ],
   "aggregates": {
@@ -5361,9 +5370,22 @@
           "moving_time": 971.0
         }
       }
+    },
+    "2027": {
+      "Walk": {
+        "2027-01-02": {
+          "activity_ids": [
+            "21561614550"
+          ],
+          "count": 1,
+          "distance": 5265.0,
+          "elevation_gain": 191.0,
+          "moving_time": 5419.0
+        }
+      }
     }
   },
-  "generated_at": "2027-01-01T21:32:33.923199+00:00",
+  "generated_at": "2027-01-02T19:48:49.967761+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/742463",
   "repo": "sheldonsmith-ai/git-sweaty",
